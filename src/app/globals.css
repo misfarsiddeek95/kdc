@@ -1,0 +1,34 @@
+/* The approved design system, used as-is. Edit the files in /design. */
+@import '../../design/tokens.css';
+@import '../../design/bundle.css';
+@import '../../design/site.css';
+
+/* ---- Additions for the production site ---- */
+.hp { position: absolute !important; left: -10000px !important; width: 1px; height: 1px; overflow: hidden; }
+.form-status:empty { display: none; }
+.form-status p { margin: 0; }
+.form-ok { padding: 12px 16px; border-radius: var(--radius-md); background: var(--reef-soft); color: var(--ink); }
+.form-err { padding: 12px 16px; border-radius: var(--radius-md); background: var(--coral-soft); color: var(--danger); }
+form[aria-busy='true'] button[type='submit'] { opacity: .6; pointer-events: none; }
+
+/* Mobile navigation (not part of the desktop-only design) */
+.menu-toggle { display: none; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: var(--radius-full); border: 1.5px solid var(--line-strong); background: transparent; color: var(--ink); font: 600 15px var(--font-sans); cursor: pointer; }
+.menu-toggle:focus-visible { outline: 2px solid transparent; box-shadow: var(--focus-ring); }
+.mobile-nav { position: absolute; left: 0; right: 0; top: 100%; z-index: 40; background: var(--surface-raised); border-bottom: 1px solid var(--line); box-shadow: var(--shadow-lg); }
+.mobile-nav[hidden] { display: none; }
+.mobile-nav ul { list-style: none; margin: 0; padding: 8px 16px; }
+.mobile-nav li a { display: flex; align-items: center; min-height: 48px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 17px; border-bottom: 1px solid var(--line); }
+.mobile-nav li a[aria-current='page'] { color: var(--reef); }
+.mobile-nav-acts { display: flex; flex-wrap: wrap; gap: 12px; padding: 16px; }
+.nav { position: relative; }
+@media (max-width: 960px) {
+  .nav .nav-links, .nav .nav-book { display: none !important; }
+  .menu-toggle { display: inline-flex; }
+  .nav nav.wrap { flex-wrap: nowrap !important; padding-top: 10px !important; padding-bottom: 10px !important; }
+  .nav .nav-logo { height: 44px !important; }
+}
+@media (max-width: 720px) {
+  .topbar .topbar-contact { display: none !important; }
+  .topbar .wrap { padding-top: 8px !important; padding-bottom: 8px !important; }
+  .topbar { font-size: 13px; line-height: 18px; }
+}

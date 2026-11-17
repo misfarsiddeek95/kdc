@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>KDC safety and credentials</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/kdc/tokens.css">
+<link rel="stylesheet" href="ds/kdc/components/bundle.css">
+<link rel="stylesheet" href="site.css">
+<script src="ds/kdc/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#006b87}a:hover{color:#06003b}
+.cred-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;background:var(--surface-raised);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);overflow:hidden}
+.cred{display:flex;gap:12px;align-items:flex-start;padding:20px 18px;border-left:1px solid var(--line)}
+.cred:first-child{border-left:0}
+.cred .ico{width:44px;height:44px;border-radius:14px}.cred .ico svg{width:22px;height:22px}
+.cred b{display:block;font-size:15px;line-height:20px}.cred small{display:block;font-size:13px;line-height:18px;color:var(--ink-muted);margin-top:2px}
+.sg-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.sg{display:flex;flex-direction:column;gap:14px;padding:24px;border-radius:var(--radius-md);background:var(--surface-raised);border:1px solid var(--line);border-top:4px solid var(--tone);box-shadow:var(--shadow-sm);transition:transform .3s,box-shadow .3s}
+.sg:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.sg-head{display:flex;align-items:center;gap:12px}
+.sg-ico{width:48px;height:48px;border-radius:14px;background:var(--tone);display:flex;align-items:center;justify-content:center;flex:none}.sg-ico svg{width:24px;height:24px}
+.sg-title{font-family:var(--font-display);font-weight:400;font-size:21px;line-height:26px}
+.sg ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.sg li{position:relative;padding-left:24px;font-size:14.5px;line-height:21px;color:var(--ink-muted)}
+.sg li::before{content:"";position:absolute;left:0;top:3px;width:15px;height:15px;border-radius:50%;background:var(--success) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l4 4 10-10'/%3E%3C/svg%3E") center/9px no-repeat}
+@media (max-width:1100px){.cred-row{grid-template-columns:repeat(2,minmax(0,1fr))}.cred{border-left:0;border-top:1px solid var(--line)}.sg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.cred-row,.sg-grid{grid-template-columns:1fr}}
+</style>
+</helmet>
+<section id="safety" class="section" style="font-family: var(--font-sans); color: var(--ink); background: var(--surface-sunken);">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 40px;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px;">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px;">
+<span class="eyebrow">Safety first, always</span>
+<h2 class="h2">A professional dive centre and <em>PADI dive school</em></h2>
+<p class="lead">KDC is a PADI 5 Star Dive Resort run by professional divers. Every dive and course follows PADI standards, with emergency oxygen and first aid on every boat and a safety plan for every dive.</p>
+</div>
+<div style="display: flex; align-items: center; gap: 14px;"><span style="display: inline-flex; align-items: center; height: 64px; padding: 0 14px; background: #ffffff; border: 1px solid var(--line); border-radius: var(--radius-sm);"><img loading="lazy" decoding="async" src="/_blob/006e57a68f723c57d2782b2b019a5815" alt="PADI" style="height: 38px; width: auto; display: block;"></span><img loading="lazy" decoding="async" class="float slow" src="/_blob/572797c5732d66a16f099ec11d0eeebf" alt="PADI 5 Star Dive Resort" style="height: 72px; width: auto; display: block; border-radius: 8px; box-shadow: var(--shadow-lg);"></div>
+</div>
+<div class="cred-row"><div class="cred"><span class="ico navy"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12z M8.5 13.8L7 21l5-3 5 3-1.5-7.2"></path></svg></span><span><b>PADI 5 Star Dive Resort</b><small>One of PADI’s highest ratings for dive centres</small></span></div><div class="cred"><span class="ico navy"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z M6 11v5c3 2 9 2 12 0v-5 M22 9v6"></path></svg></span><span><b>A PADI dive school</b><small>Courses from your first dive to PADI Divemaster, to PADI standards</small></span></div><div class="cred"><span class="ico navy"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z M9 12l2 2 4-4"></path></svg></span><span><b>Professional divers</b><small>PADI instructors and divemasters, led by a Master Scuba Diver Trainer</small></span></div><div class="cred"><span class="ico navy"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"></path></svg></span><span><b>First aid trained</b><small>Emergency First Response instructors on the team</small></span></div><div class="cred"><span class="ico navy"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4 M5 4h11l-2 4 2 4H5"></path></svg></span><span><b>Government registered</b><small>A registered business in Sri Lanka</small></span></div></div>
+<div class="sg-grid"><div class="sg reveal" style="--tone: #74e7ff;"><div class="sg-head"><span class="sg-ico" style="color: #06003b;"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6v3H9z M6 5h3 M15 5h3v16H6V5 M9 12l2 2 4-4 M9 17h6"></path></svg></span><h3 class="sg-title">Before the dive</h3></div><ul><li>PADI medical questionnaire, with a doctor’s sign-off if needed</li><li>Certification and last-dive checks, with a refresher if you need one</li><li>Equipment serviced every 6 months and tested before every dive</li><li>Full briefing, emergency plan and buddy check</li></ul></div><div class="sg reveal" style="--tone: #006b87;"><div class="sg-head"><span class="sg-ico" style="color: #ffffff;"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"></path></svg></span><h3 class="sg-title">During the dive</h3></div><ul><li>Small groups: up to 5 divers per instructor or divemaster</li><li>Depth and time kept within your training, with dive computers to rent if you don’t have one</li><li>A surface marker buoy with every guide</li><li>The boat follows the group, with a lookout on deck</li></ul></div><div class="sg reveal" style="--tone: #b83e27;"><div class="sg-head"><span class="sg-ico" style="color: #ffffff;"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6 M10 3v3 M14 3v3 M7 6h10v14a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1z M10 14a2 2 0 1 0 4 0 2 2 0 0 0-4 0"></path></svg></span><h3 class="sg-title">If something goes wrong</h3></div><ul><li>Emergency oxygen and a first-aid kit on every boat and at both centres</li><li>Crew trained in Emergency First Response and oxygen first aid</li><li>A written emergency plan, with direct contact to the nearest hospital and recompression chamber</li><li>Dive insurance strongly recommended (DAN or similar)</li></ul></div><div class="sg reveal" style="--tone: #06003b;"><div class="sg-head"><span class="sg-ico" style="color: #74e7ff;"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h12v10H6z M8 11V7a4 4 0 0 1 8 0v4 M12 15v2"></path></svg></span><h3 class="sg-title">Your security on land</h3></div><ul><li>Lockers for your valuables at both centres</li><li>Roll call before and after every dive: every diver counted back on board</li><li>Trusted drivers for hotel and airport transfers</li><li>Your personal and medical details kept private</li></ul></div></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 24px; border-radius: var(--radius-md); background: var(--reef-soft); border: 1px solid rgba(0,107,135,.25);">
+<span style="flex: 1; min-width: 260px;"><b>Questions about safety or a medical condition?</b> <span class="muted">Ask us before you book. We’ll tell you honestly what’s right for you.</span></span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px; font-weight: 600;"><a href="Legal.dc.html#medical">PADI medical form</a><a href="Terms.dc.html#s6">Our safety rules</a><a href="Contact.dc.html">Ask the team</a></div>
+</div>
+</div>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

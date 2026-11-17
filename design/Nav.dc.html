@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>KDC site header</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/kdc/tokens.css">
+<link rel="stylesheet" href="ds/kdc/components/bundle.css">
+<link rel="stylesheet" href="site.css">
+<script src="ds/kdc/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+</style>
+</helmet>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header style="font-family: var(--font-sans); color: var(--ink);">
+<div class="topbar">
+<div class="wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; padding-top: 10px; padding-bottom: 10px;">
+<span class="live"><i></i>Now diving: Trincomalee, Sandy Bay until 30 November · Kalpitiya opens in November</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px;">
+<a href="tel:+94776636590">+94 77 663 6590</a>
+<a href="https://wa.me/94776636590" rel="noopener">WhatsApp us</a>
+<a href="mailto:hello@kalpitiyadivingcenter.com">hello@kalpitiyadivingcenter.com</a>
+</div>
+</div>
+</div>
+<div class="nav" style="background: var(--surface-raised); border-bottom: 1px solid var(--line);">
+<nav aria-label="Main" class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding-top: 14px; padding-bottom: 14px;">
+<a href="Main.dc.html" aria-label="Kalpitiya Diving Center home page" style="display: flex;">
+<img fetchpriority="high" decoding="async" fetchpriority="high" decoding="async" fetchpriority="high" decoding="async" fetchpriority="high" decoding="async" fetchpriority="high" decoding="async" fetchpriority="high" decoding="async" fetchpriority="high" decoding="async" fetchpriority="high" decoding="async" fetchpriority="high" decoding="async" fetchpriority="high" decoding="async" fetchpriority="high" decoding="async" fetchpriority="high" decoding="async" fetchpriority="high" decoding="async" fetchpriority="high" decoding="async" src="/_blob/e42c1448145e74312721eeee4452dc30" alt="Kalpitiya Diving Center, KDC Happy Bubbles" style="height: 56px; width: auto; display: block;">
+</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px;">
+<sc-for list="{{links}}" as="l" hint-placeholder-count="6">
+<a class="navlink" href="{{l.href}}" aria-current="{{l.current}}">{{l.label}}</a>
+</sc-for>
+</div>
+<x-import component-from-global-scope="KDC.Button" variant="book" href="Booking.dc.html">Book a dive</x-import>
+</nav>
+</div>
+</header>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"active":{"editor":"enum","options":["home","diving","courses","centres","sites","tours","rates","about","contact"],"default":"home"},"$preview":{"width":1440,"height":140}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const a = this.props.active ?? 'home';
+    const items = [
+      { id: 'diving', label: 'Diving', href: 'Diving.dc.html' },
+      { id: 'courses', label: 'PADI courses', href: 'Courses.dc.html' },
+      { id: 'centres', label: 'Centres', href: 'Centres.dc.html' },
+      { id: 'sites', label: 'Dive sites', href: 'DiveSites.dc.html' },
+      { id: 'tours', label: 'Tours', href: 'Tours.dc.html' },
+      { id: 'rates', label: 'Get a quote', href: 'Rates.dc.html' },
+      { id: 'about', label: 'About', href: 'About.dc.html' },
+      { id: 'contact', label: 'Contact', href: 'Contact.dc.html' }
+    ];
+    return { links: items.map((i) => ({ ...i, current: i.id === a ? 'page' : undefined })) };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>KDC reviews and testimonials</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/kdc/tokens.css">
+<link rel="stylesheet" href="ds/kdc/components/bundle.css">
+<link rel="stylesheet" href="site.css">
+<script src="ds/kdc/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+</style>
+</helmet>
+<section class="section" style="font-family: var(--font-sans); color: var(--ink); background: var(--surface);">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 40px;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px;">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 640px;">
+<span class="eyebrow">Reviews and testimonials</span>
+<h2 class="h2">More than 1,400 divers have had their say</h2>
+<p class="lead">Every review is from a real guest on Google or Tripadvisor. We read them all, and reply to most.</p>
+</div>
+<div role="group" aria-label="Filter reviews by platform" style="display: flex; gap: 8px; flex-wrap: wrap;">
+<sc-for list="{{filters}}" as="f" hint-placeholder-count="3">
+<button type="button" class="chip" aria-pressed="{{f.pressed}}" onClick="{{f.pick}}" style="height: 40px; padding: 0 16px;">{{f.label}}</button>
+</sc-for>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px;">
+<sc-for list="{{platforms}}" as="p" hint-placeholder-count="2">
+<div class="card" style="padding: 28px; display: flex; flex-wrap: wrap; gap: 20px 28px; align-items: center;">
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 120px;">
+<span class="label" style="font-size: 17px;">{{p.name}}</span>
+<span style="font-family: var(--font-display); font-size: 56px; line-height: 56px;">{{p.score}}</span>
+<span style="display: flex; gap: 2px;" aria-label="{{p.aria}}">
+<sc-for list="{{stars}}" as="s" hint-placeholder-count="5"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#f0b43c"></path></svg></sc-for>
+</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; flex: 1; min-width: 200px;">
+<span class="log-value">{{p.count}} reviews</span>
+<span class="small muted">{{p.note}}</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 6px;">
+<a href="{{p.url}}" class="small" style="font-weight: 600;">{{p.read}}</a>
+<a href="{{p.url}}" class="small" style="font-weight: 600;">Write a review</a>
+</div>
+</div>
+</div>
+</sc-for>
+</div>
+
+<sc-if value="{{full}}" hint-placeholder-val="{{yes}}">
+<figure class="on-deep" style="margin: 0; border-radius: var(--radius-lg); padding: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 40px; align-items: center; position: relative; overflow: hidden;">
+<div class="ph ph-dark" style="min-height: 280px; border-radius: var(--radius-md);" role="img" aria-label="KDC guest with Sam Fernando after a dive"><span class="ph-label" aria-hidden="true">[PHOTO: guest with Sam after a dive]</span></div>
+<div style="display: flex; flex-direction: column; gap: 20px; grid-column: span 2; min-width: 0;">
+<svg aria-hidden="true" width="40" height="32" viewBox="0 0 40 32"><path d="M0 32V18C0 8 6 2 16 0l2 4C11 6 8 10 8 16h8v16zM22 32V18c0-10 6-16 16-18l2 4c-7 2-10 6-10 12h8v16z" fill="#74e7ff"></path></svg>
+<blockquote style="margin: 0;"><p style="font-family: var(--font-display); font-size: 30px; line-height: 40px; color: #fff;">Samith is simply amazing. I’ve never dived with a better dive instructor.</p></blockquote>
+<figcaption style="display: flex; flex-direction: column; gap: 4px;"><span class="label" style="color: #fff;">Sandra Leempoels</span><span class="small" style="color: var(--on-deep-muted);">[DIVER LEVEL] · Dived with KDC in [MONTH YEAR]</span></figcaption>
+</div>
+</figure>
+</sc-if>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px;">
+<sc-for list="{{shown}}" as="r" hint-placeholder-count="6">
+<article class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 14px;">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px;">
+<span style="display: flex; gap: 2px;" aria-label="5 out of 5 stars">
+<sc-for list="{{stars}}" as="s" hint-placeholder-count="5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#f0b43c"></path></svg></sc-for>
+</span>
+<span class="log" style="text-transform: uppercase; padding: 3px 10px; border-radius: 9999px; background: var(--surface-sunken); color: var(--ink-muted);">{{r.platform}}</span>
+</div>
+<p style="font-size: 16px; line-height: 26px;">“{{r.text}}”</p>
+<div style="display: flex; align-items: center; gap: 12px; margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line);">
+<span style="width: 40px; height: 40px; border-radius: 9999px; background: var(--reef-soft); display: inline-flex; align-items: center; justify-content: center; font-weight: 700; color: var(--navy);">{{r.initial}}</span>
+<span style="display: flex; flex-direction: column;"><span class="label">{{r.name}}</span><span class="small muted">{{r.meta}}</span></span>
+</div>
+</article>
+</sc-for>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;">
+<x-import component-from-global-scope="KDC.Button" variant="secondary" href="https://www.google.com/search?q=Kalpitiya+Diving+Center+reviews">Read all reviews on Google</x-import>
+<x-import component-from-global-scope="KDC.Button" variant="secondary" href="https://www.tripadvisor.com/Search?q=Kalpitiya%20Diving%20Center">Read all reviews on Tripadvisor</x-import>
+</div>
+</div>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"variant":{"editor":"enum","options":["full","compact"],"default":"full"},"$preview":{"width":1440,"height":1640}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { platform: 'all' }; }
+  renderVals() {
+    const full = (this.props.variant ?? 'full') === 'full';
+    const reviews = [
+      { name: 'Sandra Leempoels', platform: 'Google', text: 'Samith is simply amazing. I’ve never dived with a better dive instructor.', meta: 'Kalpitiya · [DATE]' },
+      { name: 'Luke P', platform: 'Tripadvisor', text: 'This is a family run business with a lot of history diving in the area.', meta: 'Kalpitiya · [DATE]' },
+      { name: 'Thusara Grero', platform: 'Google', text: 'Sam and his team put in great efforts to give the best diving experience at Trinco.', meta: 'Trincomalee · June 2025' },
+      { name: 'Jennie Rust', platform: 'Tripadvisor', text: 'They do it for the experience and not for money.', meta: 'Kalpitiya · [DATE]' },
+      { name: 'Mohan S', platform: 'Tripadvisor', text: '…helping me to reach out to one of my dreams in life of exploring the ocean in depth.', meta: '[CENTRE] · [DATE]' },
+      { name: '[REVIEWER NAME]', platform: 'Google', text: '[Latest review text, pulled in automatically from the Google reviews feed.]', meta: '[CENTRE] · [DATE]' }
+    ];
+    const pick = (id) => () => this.setState({ platform: id });
+    const p = this.state.platform;
+    const shown = reviews.filter((r) => p === 'all' || r.platform.toLowerCase() === p).slice(0, full ? 6 : 3).map((r) => ({ ...r, initial: r.name.replace('[', '').charAt(0) }));
+    return {
+      yes: true, full,
+      stars: [1, 2, 3, 4, 5],
+      filters: [{ id: 'all', label: 'All reviews' }, { id: 'google', label: 'Google' }, { id: 'tripadvisor', label: 'Tripadvisor' }].map((f) => ({ ...f, pressed: String(p === f.id), pick: pick(f.id) })),
+      platforms: [
+        { name: 'Google', score: '5.0', aria: 'Rated 5.0 out of 5 on Google', count: '973', note: 'Kalpitiya 745 reviews · Trincomalee 228 reviews', read: 'Read on Google', url: 'https://maps.app.goo.gl/7ojx3Jmv6Pat5KD5A' },
+        { name: 'Tripadvisor', score: '4.9', aria: 'Rated 4.9 out of 5 on Tripadvisor', count: '481', note: 'Travellers’ Choice and Certificate of Excellence, 2019–2025', read: 'Read on Tripadvisor', url: 'https://www.tripadvisor.co.uk/Attraction_Review-g1404719-d13229485-Reviews-Kalpitiya_Diving_Center-Kalpitiya_North_Western_Province.html' }
+      ],
+      shown
+    };
+  }
+}
+</script>
+</body>
+</html>
