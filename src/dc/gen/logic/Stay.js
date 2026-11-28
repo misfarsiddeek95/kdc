@@ -5,16 +5,16 @@ class Component extends DCLogic {
   renderVals() {
     return {
       rooms: [
-        { name: 'Beach cabana', price: true, text: 'A simple cabana with a single bed, its own bathroom and an open view, a short walk from the boats.', photo: '[PHOTO: inside a cabana]', alt: 'Inside a beach cabana at KDC Kalpitiya', log: [{ label: 'Sleeps', value: '1' }, { label: 'Bed', value: 'Single' }, { label: 'Bath', value: 'Own' }] },
-        { name: 'Meals included', text: 'Food is provided during your stay, so you can focus on diving. Tell us about any dietary needs.', photo: '[PHOTO: meal at the centre]', alt: 'Sri Lankan meal served at KDC Kalpitiya', log: [{ label: 'Meals', value: 'Provided' }, { label: 'Diet', value: 'On request' }] },
-        { name: 'Steps from the boat', text: 'Leave your gear to dry, walk to the centre and head out to the reef. No transfers between dives.', photo: '[PHOTO: gear drying by the centre]', alt: 'Dive gear drying by the KDC Kalpitiya centre', log: [{ label: 'Centre', value: 'Next door' }, { label: 'Lockers', value: 'Yes' }] }
+        { name: 'Coconut-leaf cabana', price: true, text: 'One of three simple cabanas in Kalpitiya, with its own bathroom, a lagoon view and a garden. Fan-cooled, with cold-water showers. Breakfast included.', photo: '[PHOTO: coconut-leaf cabana]', alt: 'Coconut-leaf cabana with a lagoon view at KDC Kalpitiya', log: [{ label: 'Cabanas', value: '3' }, { label: 'Bath', value: 'Own' }, { label: 'View', value: 'Lagoon' }] },
+        { name: 'Sam’s family homestay', price: true, text: 'Two rooms in Sam’s family home in Kalpitiya, with air conditioning, hot water and a garden. Breakfast included.', photo: '[PHOTO: room at Sam’s home]', alt: 'Guest room in Sam’s family home, Kalpitiya', log: [{ label: 'Rooms', value: '2' }, { label: 'A/C', value: 'Yes' }, { label: 'Hot water', value: 'Yes' }] },
+        { name: 'Trincomalee room', price: true, text: 'Diving the east coast? We arrange an air-conditioned room near the centre on Sandy Bay, with one large bed for two and breakfast.', photo: '[PHOTO: room near Sandy Bay]', alt: 'Air-conditioned room near Sandy Bay, Trincomalee', log: [{ label: 'Sleeps', value: '2' }, { label: 'Bed', value: 'Large' }, { label: 'A/C', value: 'Yes' }] }
       ],
-      amenities: ['Meals provided', 'Fan-cooled cabanas', 'Own bathroom (cold water)', 'Gear drying area', 'Lockers for valuables', 'Steps from the dive centre', 'Airport and hotel transfers', 'Open views'],
+      amenities: ['Breakfast included', 'Check-in 2 p.m., check-out 11 a.m.', 'Lagoon-view cabanas', 'A/C and hot water at Sam’s home', 'Garden in Kalpitiya', 'Rooms arranged in Trincomalee', 'Airport and hotel transfers', 'Run by the KDC family'],
       packages: [
-        { name: 'Dive and stay: 3 nights + 4 dives', inc: 'Cabana, meals, 4 boat dives with full gear' },
-        { name: 'Dive week: 6 nights + 10 dives', inc: 'Cabana, meals, 10 boat dives with full gear' },
-        { name: 'Learn to dive: 4 nights + Open Water', inc: 'Cabana, meals, PADI Open Water course and certification' },
-        { name: 'Level up: 3 nights + Advanced', inc: 'Cabana, meals, PADI Advanced Open Water course and certification' }
+        { name: 'Dive and stay: 3 nights + 4 dives', inc: 'Room, breakfast, 4 boat dives with full gear' },
+        { name: 'Dive week: 6 nights + 10 dives', inc: 'Room, breakfast, 10 boat dives with full gear' },
+        { name: 'Learn to dive: 4 nights + Open Water', inc: 'Room, breakfast, PADI Open Water course and certification' },
+        { name: 'Level up: 3 nights + Advanced', inc: 'Room, breakfast, PADI Advanced Open Water course and certification' }
       ]
     };
   }

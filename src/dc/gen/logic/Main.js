@@ -50,8 +50,8 @@ class Component extends DCLogic {
       life2: ['Napoleon wrasse', 'stingrays', 'yellow-line snapper'],
       life3: ['a small cave', 'snapper schools', 'octopus'],
       starts: [
-        { who: 'Never dived', title: 'Discover Scuba Diving', icon: 'M3 9c0-1.1.9-2 2-2h14a2 2 0 0 1 2 2v4a3 3 0 0 1-3 3h-3l-3-2-3 2H6a3 3 0 0 1-3-3z M21 4v3', tone: 'var(--cyan)', cls: '', text: 'Try scuba with an instructor at your side. No experience needed.', meta: '1–2 days · to 12 m', cta: 'Try your first dive', href: 'Programme.dc.html' },
-        { who: 'Learn to dive', title: 'PADI Open Water Diver', icon: 'M4 4h16v12H4z M8 8h8 M8 12h5 M15 16v5l2-1.5 2 1.5v-5', tone: 'var(--reef)', cls: '', text: 'Your first certification, recognised worldwide, for life.', meta: '3–4 days · to 18 m', cta: 'See the course', href: 'OpenWater.dc.html' },
+        { who: 'Never dived', title: 'Discover Scuba Diving', icon: 'M3 9c0-1.1.9-2 2-2h14a2 2 0 0 1 2 2v4a3 3 0 0 1-3 3h-3l-3-2-3 2H6a3 3 0 0 1-3-3z M21 4v3', tone: 'var(--cyan)', cls: '', text: 'Try scuba with an instructor at your side. No experience needed.', meta: '1–2 days · Max depth 12 m', cta: 'Try your first dive', href: 'Programme.dc.html' },
+        { who: 'Learn to dive', title: 'PADI Open Water Diver', icon: 'M4 4h16v12H4z M8 8h8 M8 12h5 M15 16v5l2-1.5 2 1.5v-5', tone: 'var(--reef)', cls: '', text: 'Your first certification, recognised worldwide, for life.', meta: '3–4 days · Max depth 18 m', cta: 'See the course', href: 'OpenWater.dc.html' },
         { who: 'Already certified', title: 'Fun dives and refreshers', icon: 'M3 18c3-1 5-4 6-8l2-6 2 6c1 4 3 7 6 8 M7 21h10 M12 4v9', tone: 'var(--sun)', cls: 'sun', text: 'Guided boat dives in groups of up to 5, or a refresher if you need one.', meta: '1–2 dives a day', cta: 'Plan your dives', href: 'ProgFun.dc.html' },
         { who: 'Go further', title: 'Advanced, Rescue and Pro', icon: 'M3 17l6-6 4 4 8-8 M15 7h6v6', tone: 'var(--navy)', cls: 'navy', text: 'Keep learning, all the way to PADI instructor level.', meta: 'Advanced to Instructor', cta: 'All PADI courses', href: 'Courses.dc.html' }
       ],
@@ -61,7 +61,7 @@ class Component extends DCLogic {
         { icon: icons.cal, title: 'Two coasts, all year', text: 'We move with the monsoon, so there’s always a coast in season.' },
         { icon: icons.gear, title: 'Well-kept equipment', text: 'Equipment, food, tea or coffee and water included on every dive and course.' },
         { icon: icons.van, title: 'Airport and hotel transfers', text: 'We pick you up from the airport or your hotel and drop you back afterwards.' },
-        { icon: icons.home, title: 'Stay by the beach', text: 'Simple beach cabanas with meals at KDC Kalpitiya.' },
+        { icon: icons.home, title: 'Stay by the beach', text: 'Lagoon-view cabanas and a family homestay at KDC Kalpitiya.' },
         { icon: icons.cam, title: 'Photos of your dive', text: 'We share underwater photos and videos with every diver.' },
         { icon: icons.leaf, title: 'Care for the reef', text: 'PADI AWARE, Dive Against Debris and reef clean-ups on both coasts.' }
       ],
@@ -75,7 +75,7 @@ class Component extends DCLogic {
         { href: 'ActDolphin.dc.html', icon: 'M3 15c3-6 10-8 16-5l2-3v5c-2 4-7 6-12 5l-3 3v-4c-1 0-2-.5-3-1z M15 11h.01', title: 'Dolphin watching', text: 'Boat trips out to the dolphin pods off the coast.', where: 'Both coasts' },
         { href: 'ActWhale.dc.html', icon: 'M3 12c0 4 4 7 9 7s8-3 8-7l2-3-4 1c-2 0-3 2-4 2H3z M9 8c0-1.5 1-3 3-3 M12 8c0-1.5-1-3-3-3 M7 14h.01', title: 'Whale watching', text: 'Head offshore in season to look for whales.', where: 'Both coasts' },
         { href: 'ActWilpattu.dc.html', icon: 'M7 7a3 3 0 0 0-3 3v6a3 3 0 1 0 6 0v-6a3 3 0 0 0-3-3z M17 7a3 3 0 0 0-3 3v6a3 3 0 1 0 6 0v-6a3 3 0 0 0-3-3z M10 12h4', title: 'Wilpattu safari', text: 'A jeep safari in Sri Lanka\u2019s largest national park.', where: 'From Kalpitiya' },
-        { href: 'ActCooking.dc.html', icon: 'M4 11h16v3a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z M2 11h20 M9 7c0-1 1-1 1-2.5 M13 7c0-1 1-1 1-2.5', title: 'Village cooking', text: 'Cook rice and curry with a local family, then eat together.', where: 'Kalpitiya' }
+        { href: 'ActCooking.dc.html', icon: 'M4 11h16v3a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z M2 11h20 M9 7c0-1 1-1 1-2.5 M13 7c0-1 1-1 1-2.5', title: 'Village cooking', text: 'Cook rice and curry with Sam’s family, then eat together.', where: 'Kalpitiya' }
       ]
     };
   }

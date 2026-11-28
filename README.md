@@ -68,7 +68,6 @@ The build is complete; these are content gaps carried over from the design:
 - **Legal pages** (terms, booking and cancellation policy, privacy) are drafts:
   have them reviewed by a Sri Lankan lawyer. The internal "draft" notes are
   hidden on the live site but the wording has not been approved.
-- **Business registration number**: shows "Available on request" until added.
 - **Blog**: the single article at `/blog/four-generations-under-the-indian-ocean/`
   is still template text (kept `noindex`).
 - **reCAPTCHA wording**: the contact form mentions reCAPTCHA. Set the two

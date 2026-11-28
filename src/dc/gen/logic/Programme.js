@@ -11,7 +11,7 @@ class Component extends DCLogic {
         expect: 'A short briefing, practice in calm shallow water, then one to three guided dives on the reef. If you love it, your dives can count towards the PADI Open Water Diver course.',
         points: ['Basic safety and equipment', 'Breathing and clearing your mask', 'Practice in a pool or shallow water', 'Guided dives with your instructor'],
         schedules: [
-          { tone: 'west', steps: [{ t: 'Day 1 · pm', text: '2–2.5 hour pool session' }, { t: 'Day 2', text: 'Check-in 7.30 a.m.' }, { t: 'Day 2', text: '1 or 2 dives to 12 m' }, { t: 'Day 2', text: 'Back on the beach, photos' }] },
+          { tone: 'west', steps: [{ t: 'Day 1 · pm', text: '2–2.5 hour pool session' }, { t: 'Day 2', text: 'Check-in 7.30 a.m.' }, { t: 'Day 2', text: '1 or 2 dives, max depth 12 m' }, { t: 'Day 2', text: 'Back on the beach, photos' }] },
           { tone: 'east', steps: [{ t: '7.30 a.m.', text: 'Check-in and briefing' }, { t: 'Morning', text: 'Three shallow dives, no pool' }, { t: '1.00 p.m.', text: 'Back on the beach, photos' }, { t: '—', text: 'One day only' }] }
         ],
         packages: [{ name: 'Discover Scuba, 1 dive', inc: 'Instructor, equipment, pool or shallow session' }, { name: 'Discover Scuba, 2 dives', inc: 'As above, plus a second dive' }, { name: 'Underwater photos', inc: 'Photos and video of your dive' }],
@@ -24,7 +24,7 @@ class Component extends DCLogic {
         points: ['Briefing before every dive', 'Sites chosen for your level', 'Food and drinks between dives', 'Underwater photos of your dive'],
         schedules: [
           { tone: 'west', steps: [{ t: '7.30 a.m.', text: 'Check-in, gear and briefing' }, { t: '8.00 a.m.', text: 'Boat out to the first site' }, { t: '10.00 a.m.', text: 'Second dive' }, { t: '12.00 p.m.', text: 'Back on the beach' }] },
-          { tone: 'east', steps: [{ t: '7.30 a.m.', text: 'Check-in, gear and briefing' }, { t: '8.00 a.m.', text: 'First dive, to 12 m' }, { t: '10.00 a.m.', text: 'Second dive, to 18 m' }, { t: 'Afternoon', text: 'Afternoon dives available' }] }
+          { tone: 'east', steps: [{ t: '7.30 a.m.', text: 'Check-in, gear and briefing' }, { t: '8.00 a.m.', text: 'First dive, max depth 12 m' }, { t: '10.00 a.m.', text: 'Second dive, to 18 m' }, { t: 'Afternoon', text: 'Afternoon dives available' }] }
         ],
         packages: [{ name: '1 boat dive', inc: 'Divemaster, full equipment, food' }, { name: '2 boat dives', inc: 'Two sites, same morning' }, { name: '10-dive pack', inc: 'Use over your stay' }],
         needs: ['A diving certification', 'Your last dive within 6 months, or a refresher', 'Your certification card or eCard'],
@@ -36,7 +36,7 @@ class Component extends DCLogic {
         points: ['Equipment and dive planning', 'Hand signals and buddy checks', 'Buoyancy and mask skills', 'A relaxed first dive back'],
         schedules: [
           { tone: 'west', steps: [{ t: 'Day 1 · pm', text: 'Pool session' }, { t: 'Day 2 · 7.30', text: 'Check-in and briefing' }, { t: 'Day 2', text: '1 or 2 dives' }, { t: 'Day 2', text: 'Logbook and feedback' }] },
-          { tone: 'east', steps: [{ t: '7.30 a.m.', text: 'Check-in and briefing' }, { t: 'Morning', text: 'One dive to 12 m' }, { t: 'Morning', text: 'Second dive to 18 m' }, { t: '—', text: 'Then a shallow skills dive' }] }
+          { tone: 'east', steps: [{ t: '7.30 a.m.', text: 'Check-in and briefing' }, { t: 'Morning', text: 'One dive, max depth 12 m' }, { t: 'Morning', text: 'Second dive to 18 m' }, { t: '—', text: 'Then a shallow skills dive' }] }
         ],
         packages: [{ name: '1 refresher dive', inc: 'Instructor, pool session, equipment' }, { name: '2 refresher dives', inc: 'As above, plus a second dive' }],
         needs: ['A diving certification', 'Your logbook, if you have one'],

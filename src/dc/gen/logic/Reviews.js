@@ -20,7 +20,7 @@ class Component extends DCLogic {
       stars: [1, 2, 3, 4, 5],
       filters: [{ id: 'all', label: 'All reviews' }, { id: 'google', label: 'Google' }, { id: 'tripadvisor', label: 'Tripadvisor' }].map((f) => ({ ...f, pressed: String(p === f.id), pick: pick(f.id) })),
       platforms: [
-        { name: 'Google', score: '5.0', aria: 'Rated 5.0 out of 5 on Google', count: '973', note: 'Kalpitiya 745 reviews · Trincomalee 228 reviews', read: 'Read on Google', url: 'https://maps.app.goo.gl/7ojx3Jmv6Pat5KD5A' },
+        { name: 'Google', score: '5.0', aria: 'Rated 5.0 out of 5 on Google', count: '973', note: 'Kalpitiya 745 reviews · Trincomalee 228 reviews', read: 'Read on Google', url: 'https://maps.app.goo.gl/EhQYXXA7eC7bEJYYA' },
         { name: 'Tripadvisor', score: '4.9', aria: 'Rated 4.9 out of 5 on Tripadvisor', count: '481', note: 'Travellers’ Choice and Certificate of Excellence, 2019–2025', read: 'Read on Tripadvisor', url: 'https://www.tripadvisor.co.uk/Attraction_Review-g1404719-d13229485-Reviews-Kalpitiya_Diving_Center-Kalpitiya_North_Western_Province.html' }
       ],
       shown

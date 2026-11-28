@@ -36,17 +36,17 @@ class Component extends DCLogic {
         address: 'Kandakuliya, Kalpitiya',
         season: 'Open November – 10 April',
         travel: [
-          { from: 'Colombo airport (BIA)', how: 'About 130 km. We can pick you up at the airport.' },
+          { from: 'Bandaranaike International Airport, Katunayake', how: 'About 130 km, about 3 hours by car. We can pick you up at the airport.' },
           { from: 'Your hotel', how: 'We pick you up for every dive, course and tour.' },
           { from: 'Trincomalee', how: 'Ask us about a transfer between our two centres.' }
         ],
-        pickup: 'We pick you up from your hotel or room for every dive and tour, and meet you at Colombo airport if you like. Tell us where you’re staying when you book.',
+        pickup: 'We pick you up from your hotel or room for every dive and tour, and meet you at the airport in Katunayake if you like. Tell us where you’re staying when you book.',
         mapEmbed: 'https://www.google.com/maps?q=Kalpitiya+Diving+Center,+Kandakuliya&ll=8.2037,79.7007&z=13&output=embed', mapAlt: 'Map of the KDC dive centre at Kandakuliya, Kalpitiya, Sri Lanka',
         faq: [
           { q: 'When is the best time to dive Kalpitiya?', a: 'Between November and early April. The best days depend on the weather, so we pick the calmest sites each morning.' },
           { q: 'Do we dive from a boat or the shore?', a: 'Almost all Kalpitiya dives are boat dives. The ride depends on the site we choose for the day.' },
           { q: 'Can I see dolphins here?', a: 'Yes. Kalpitiya is known for its dolphin pods, and we run dolphin-watching trips in season.' },
-          { q: 'Can I stay at KDC?', a: 'Yes, simple beach cabanas with meals, steps from the centre. See Stay with KDC.' }
+          { q: 'Can I stay at KDC?', a: 'Yes: three lagoon-view cabanas or a room in Sam’s family home, with breakfast. See Stay with KDC.' }
         ],
         otherHref: 'LocationTrinco.dc.html', otherName: 'Trincomalee, Sandy Bay', otherNote: 'East coast · 15 March – 30 November'
       },
@@ -75,7 +75,7 @@ class Component extends DCLogic {
         address: 'Sandy Bay Rd, Manayaweli, Trincomalee',
         season: 'Open 15 March – 30 November',
         travel: [
-          { from: 'Colombo airport (BIA)', how: 'We can pick you up at the airport.' },
+          { from: 'Bandaranaike International Airport, Katunayake', how: 'About 4 hours by car. We can pick you up at the airport.' },
           { from: 'Your hotel', how: 'We pick you up for every dive, course and tour.' },
           { from: 'Kalpitiya', how: 'Ask us about a transfer between our two centres.' }
         ],
